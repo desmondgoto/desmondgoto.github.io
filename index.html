@@ -40,6 +40,8 @@ h1{font-size:clamp(2.4rem,5vw,3.6rem);line-height:1.08;margin:0 0 18px;letter-sp
 .btn{display:inline-block;font-weight:600;font-size:15px;text-decoration:none;padding:11px 18px;border-radius:9px;border:1px solid var(--accent);transition:transform .2s,box-shadow .2s,background .2s}
 .btn.p{background:var(--accent);color:var(--bg)}.btn.s{color:var(--accent)}
 .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -8px var(--accent)}
+.btn.sbtn{background:transparent;cursor:pointer;line-height:inherit}
+.btn.sbtn.done{background:var(--accent);color:var(--bg)}
 .ph{position:relative;max-width:380px;margin-left:auto}
 .ph::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:18px;background:var(--accent2);z-index:0}
 .ph img{position:relative;z-index:1;display:block;width:100%;border-radius:18px;aspect-ratio:4/5;object-fit:cover;box-shadow:0 20px 40px -24px rgba(0,0,0,.45)}
@@ -202,10 +204,9 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="contact">
 <h2 class="rv">Contact</h2>
 <div class="card rv" style="text-align:center;padding:40px 24px">
-<h3 style="font-size:1.5rem;margin-bottom:10px">Let’s talk</h3>
-<p style="max-width:520px;margin:0 auto 22px;color:var(--muted)">Interested in markets, macro, or policy roles, or just want to talk geopolitics? I’d be glad to hear from you.</p>
-<div class="btns" style="justify-content:center"><a class="btn p" href="mailto:gotodesmond@gmail.com">Email me</a><a class="btn s" href="Desmond-Goto-Resume.pdf?v=2026-12" download="Desmond-Goto-Resume.pdf">Résumé (PDF)</a><a class="btn s" href="https://www.linkedin.com/in/desmond-mcdonagh-goto-55007b211/">LinkedIn</a><a class="btn s" href="https://substack.com/@desmondgoto">Substack</a></div>
-<p style="margin:22px 0 0"><button class="share" type="button" data-share aria-label="Share: copy this website's link to your clipboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span class="lbl-wrap"><span class="lbl">Share this site</span><span class="lbl-long">: copy link</span></span></button></p>
+<h3 style="font-size:1.5rem;margin-bottom:22px">Find me here</h3>
+<div class="btns" style="justify-content:center"><a class="btn p" href="mailto:gotodesmond@gmail.com">Email me</a><a class="btn s" href="https://www.linkedin.com/in/desmond-mcdonagh-goto-55007b211/">LinkedIn</a><a class="btn s" href="https://substack.com/@desmondgoto">Substack</a></div>
+<div class="btns" style="justify-content:center;margin-top:12px"><a class="btn s" href="Desmond-Goto-Resume.pdf?v=2026-12" download="Desmond-Goto-Resume.pdf">Résumé (PDF)</a><button class="btn s sbtn" type="button" data-share aria-label="Share: copy this website's link to your clipboard"><span class="lbl">Share this site</span><span class="lbl-long"></span></button></div>
 </div>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
